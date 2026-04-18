@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact APEX-NG — Partner applications, signal subscriptions, prop firm consultations.">
+<title>Contact | APEX-NG</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+.contact-info { padding: 32px; background: var(--blue-dark); border-radius: var(--radius-md); color: white; }
+.contact-info h2 { font-size: 22px; font-weight: 700; color: white; margin-bottom: 8px; }
+.contact-info p { font-size: 14px; color: #85B7EB; line-height: 1.7; margin-bottom: 24px; }
+.contact-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 20px; }
+.c-icon { width: 36px; height: 36px; background: rgba(255,255,255,0.1); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 16px; }
+.c-label { font-size: 11px; color: #85B7EB; margin-bottom: 2px; }
+.c-val { font-size: 14px; color: white; font-weight: 500; }
+.form-card { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 32px; }
+.form-card h2 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.form-card p { font-size: 14px; color: var(--gray-400); margin-bottom: 24px; }
+.success-msg { display: none; background: var(--green-light); border-radius: var(--radius-sm); padding: 16px; font-size: 14px; color: var(--green-text); margin-top: 12px; font-weight: 500; }
+@media(max-width:768px){ .contact-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">APEX<span>-NG</span></a>
+    <ul class="nav-links">
+      <li><a href="pricing.html">Partner tiers</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="signals.html">Signals</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="apply.html" class="nav-cta">Apply now</a>
+    <button class="nav-mobile-btn" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="pricing.html">Partner tiers</a><a href="services.html">Services</a>
+  <a href="signals.html">Signals</a><a href="faq.html">FAQ</a>
+  <a href="about.html">About</a><a href="apply.html" style="color:var(--blue-mid);font-weight:600">Apply now →</a>
+</div>
+
+<section class="hero" style="padding:56px 24px">
+  <div class="container text-center">
+    <div class="hero-badge">Get in touch</div>
+    <h1>We're here to <em>help</em></h1>
+    <p>Whether you have questions about the partnership programme, signal services, or prop firm ownership — our team responds within 24 hours.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Contact APEX-NG</h2>
+        <p>We respond to all enquiries within 24 hours. For urgent matters, reach us on WhatsApp.</p>
+        <div class="contact-item"><div class="c-icon">✉</div><div><div class="c-label">Email</div><div class="c-val">team@apex-ng.com</div></div></div>
+        <div class="contact-item"><div class="c-icon">💬</div><div><div class="c-label">WhatsApp</div><div class="c-val">Message us on WhatsApp</div></div></div>
+        <div class="contact-item"><div class="c-icon">📱</div><div><div class="c-label">Telegram</div><div class="c-val">@apexng_official</div></div></div>
+        <div class="contact-item"><div class="c-icon">🕐</div><div><div class="c-label">Response time</div><div class="c-val">Within 24 hours</div></div></div>
+        <div style="border-top:1px solid rgba(255,255,255,0.1);margin-top:24px;padding-top:20px">
+          <div style="font-size:12px;color:#85B7EB;margin-bottom:10px;font-weight:600;text-transform:uppercase;letter-spacing:0.05em">Quick links</div>
+          <a href="apply.html" style="display:block;font-size:14px;color:#9FE1CB;text-decoration:none;margin-bottom:8px">→ Apply as a partner trader</a>
+          <a href="services.html#propfirm" style="display:block;font-size:14px;color:#9FE1CB;text-decoration:none;margin-bottom:8px">→ Book a prop firm consultation</a>
+          <a href="signals.html" style="display:block;font-size:14px;color:#9FE1CB;text-decoration:none">→ Subscribe to signal services</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <h2>Send us a message</h2>
+        <p>Tell us what you're interested in and we'll get back to you with the right information.</p>
+        <div class="form-grid-2">
+          <div class="form-group"><label>First name</label><input type="text" placeholder="James"></div>
+          <div class="form-group"><label>Last name</label><input type="text" placeholder="Okafor"></div>
+        </div>
+        <div class="form-group"><label>Email address</label><input type="email" placeholder="you@email.com"></div>
+        <div class="form-group"><label>I'm interested in...</label>
+          <select id="interest">
+            <option value="">Select topic...</option>
+            <option>Partner application (Tier 1, 2 or 3)</option>
+            <option>Signal services subscription</option>
+            <option>Owning a prop firm through APEX-NG</option>
+            <option>General enquiry</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Tell us what you'd like to know..."></textarea></div>
+        <button class="btn btn-primary btn-full" style="font-size:15px;padding:13px" onclick="sendMsg()">Send message →</button>
+        <div class="success-msg" id="successMsg">✓ Message sent! We'll be in touch within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><div class="footer-logo">APEX<span>-NG</span></div><div class="footer-tagline">Proprietary trading firm. Trade global markets from home.</div></div>
+      <div class="footer-col"><h4>Partnership</h4><a href="pricing.html">Partner tiers</a><a href="apply.html">Apply now</a><a href="faq.html">FAQ</a></div>
+      <div class="footer-col"><h4>Services</h4><a href="services.html">Prop firm ownership</a><a href="signals.html">Signal services</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="terms.html">Terms</a></div>
+    </div>
+    <div class="footer-disclaimer">APEX-NG trades its own proprietary capital only. Trading involves significant risk of loss. Past performance is not indicative of future results.</div>
+    <div class="footer-bottom"><span>© 2026 APEX-NG. All rights reserved.</span><span>team@apex-ng.com</span></div>
+  </div>
+</footer>
+<script>
+function sendMsg(){
+  document.getElementById('successMsg').style.display='block';
+  window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});
+}
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+var params=new URLSearchParams(window.location.search);
+var plan=params.get('plan');
+if(plan){var sel=document.getElementById('interest');if(sel)sel.value='Signal services subscription';}
+</script>
+</body>
+</html>
